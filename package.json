@@ -1,0 +1,16 @@
+{
+  "name": "n8n-checkup",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Checks an exported n8n workflow in the browser and shows what to fix first.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "rules:check": "node update-rules.mjs --check",
+    "rules:update": "node update-rules.mjs"
+  },
+  "rules": {
+    "repo": "lorenzespinosa/n8n-audit",
+    "commit": "c3e0157"
+  }
+}
