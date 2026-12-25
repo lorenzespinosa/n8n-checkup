@@ -85,7 +85,6 @@
 .ask { margin: clamp(48px, 7vw, 88px) 0; padding: clamp(24px, 4vw, 44px); background: var(--rose); border-radius: 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px }
 .ask h2 { font: 700 clamp(1.5rem, 2.6vw, 2.125rem)/1.1 var(--display); letter-spacing: -.035em; text-wrap: balance }
 .ask div { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px }
-.ask a:not(.go) { color: var(--link); font-weight: 600; min-height: 44px; display: inline-flex; align-items: center; text-underline-offset: .24em }
 
 @media (min-width: 52.01rem) { .side:first-child { position: sticky; top: 72px; align-self: start } }
 @media (max-width: 52rem) {
