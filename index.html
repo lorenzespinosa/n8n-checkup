@@ -83,7 +83,7 @@
     <h2 id="how-title">What the score means</h2>
     <p>Each part is worth 20 points. Fix the list from the top, because a workflow can score well and still have one serious problem.</p>
     <dl class="parts">
-      <div><dt>Handles failures</dt><dd>Steps that call other systems, run code or use a database have a plan for when they fail.</dd></div>
+      <div><dt>Handles failures</dt><dd>Steps that make web requests, run code or use a database have a plan for when they fail. App steps like Slack and Gmail aren’t checked for this.</dd></div>
       <div><dt>Keeps keys safe</dt><dd>No passwords or keys are written in the steps. If it finds one, it tells you where and never shows it.</dd></div>
       <div><dt>Clear names</dt><dd>Steps are named after what they do.</dd></div>
       <div><dt>Easy to follow</dt><dd>The workflow isn’t too long, and no single field does too much.</dd></div>

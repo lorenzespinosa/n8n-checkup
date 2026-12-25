@@ -12,7 +12,7 @@ Each part is worth 20 points.
 
 | Part | What earns the points |
 | --- | --- |
-| Handles failures | Steps that call other systems, run code or use a database have a plan for when they fail, and the workflow has an error workflow |
+| Handles failures | Steps that make web requests, run code or use a database have a plan for when they fail, and the workflow has an error workflow. App steps like Slack and Gmail aren't checked for this |
 | Keeps keys safe | No passwords or keys are written in the steps |
 | Clear names | Steps are named after what they do |
 | Easy to follow | The workflow isn't too long, and no single field does too much |
